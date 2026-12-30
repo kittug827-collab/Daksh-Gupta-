@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Personal AI voice assistant with customizable voice personas, animated holographic HUD core, live speech interaction, and smart commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
